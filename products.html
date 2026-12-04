@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Browse Larver Krasivyy skincare, health and wellness, and personal care products with prices and bundle offers.">
+<title>Products — Larver Krasivyy | Skincare, Health &amp; Personal Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WRAPPER: holds header, main and footer -->
+<div class="wrapper">
+
+
+<!-- HEADER + NAVIGATION (identical on every page) -->
+<header class="main-header">
+<div class="topbar">
+  <div class="container">
+    <span class="tagline"><i class="fa-solid fa-leaf"></i> &nbsp;Organic Korean Beauty &amp; Health — KKM Approved</span>
+    <span class="top-icons">
+      <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="#" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+    </span>
+  </div>
+</div>
+
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Larver Krasivyy logo">
+      <span class="brand-text">
+        <span class="brand-name">Larver Krasivyy</span><br>
+        <span class="brand-sub">Organic Korean Beauty &amp; Health</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('nav.main-nav').classList.toggle('open')">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="aboutus.html" class="nav-link">About Us</a></li>
+        <li class="has-dropdown selected">
+          <a href="products.html" class="nav-link active" aria-current="page">Products <i class="fa-solid fa-chevron-down"></i></a>
+          <div class="dropdown">
+            <a href="#" data-filter="skincare"><span class="dot skincare"></span>Skincare</a>
+            <a href="#" data-filter="health"><span class="dot health"></span>Health &amp; Wellness</a>
+            <a href="#" data-filter="personal"><span class="dot personal"></span>Personal Care</a>
+          </div>
+        </li>
+        <li><a href="contactus.html" class="nav-link">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN: only this area changes between pages -->
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Our Products</h1>
+    <p>Three categories, one promise — gentle, effective, and KKM-approved wellness for every day.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <!-- Filter tabs -->
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="skincare">Skincare</button>
+      <button class="filter-tab" data-filter="health">Health &amp; Wellness</button>
+      <button class="filter-tab" data-filter="personal">Personal Care</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Skincare -->
+      <div class="product-card" data-cat="skincare" id="skincare">
+        <div class="product-img"><span class="cat-tag cat-skincare">Skincare</span><img src="images/product-cleanser.jpg" alt="Gentle Facial Cleanser"></div>
+        <div class="product-body"><h3>Gentle Facial Cleanser</h3><p class="desc">Botanical gel cleanser that purifies without stripping natural moisture.</p>
+          <div class="product-foot"><span class="price">RM 39<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="skincare">
+        <div class="product-img"><span class="cat-tag cat-skincare">Skincare</span><img src="images/balancing-toner.jpg" alt="Balancing Toner"></div>
+        <div class="product-body"><h3>Balancing Toner</h3><p class="desc">Alcohol-free toner that restores pH balance and preps skin for serums.</p>
+          <div class="product-foot"><span class="price">RM 45<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="skincare">
+        <div class="product-img"><span class="cat-tag cat-skincare">Skincare</span><img src="images/product-serum.jpg" alt="Brightening Facial Serum"></div>
+        <div class="product-body"><h3>Brightening Facial Serum</h3><p class="desc">Vitamin C + niacinamide serum for a luminous, even-toned complexion.</p>
+          <div class="product-foot"><span class="price">RM 69<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="skincare">
+        <div class="product-img"><span class="cat-tag cat-skincare">Skincare</span><img src="images/product-sunscreen.jpg" alt="Daily UV Defense Sunscreen"></div>
+        <div class="product-body"><h3>Daily UV Defense SPF50</h3><p class="desc">Lightweight, no-white-cast sunscreen with broad-spectrum protection.</p>
+          <div class="product-foot"><span class="price">RM 49<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+
+      <!-- Health & Wellness -->
+      <div class="product-card" data-cat="health" id="health">
+        <div class="product-img"><span class="cat-tag cat-health">Health</span><img src="images/vitamin-c.jpg" alt="Vitamin C+ Effervescent"></div>
+        <div class="product-body"><h3>Vitamin C+ Effervescent</h3><p class="desc">1000mg vitamin C with zinc for daily immunity and radiant skin.</p>
+          <div class="product-foot"><span class="price">RM 59<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="health">
+        <div class="product-img"><span class="cat-tag cat-health">Health</span><img src="images/probiotic.jpg" alt="Probiotic Gut Health"></div>
+        <div class="product-body"><h3>Probiotic Gut Health</h3><p class="desc">12-strain probiotic blend for digestion, immunity, and clear skin.</p>
+          <div class="product-foot"><span class="price">RM 69<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="health">
+        <div class="product-img"><span class="cat-tag cat-health">Health</span><img src="images/collagen-drink.jpg" alt="Collagen Glow Drink"></div>
+        <div class="product-body"><h3>Collagen Glow Drink</h3><p class="desc">Marine collagen peptides with hyaluronic acid for skin elasticity.</p>
+          <div class="product-foot"><span class="price">RM 79<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="health">
+        <div class="product-img"><span class="cat-tag cat-health">Health</span><img src="images/immunity-booster.jpg" alt="Herbal Immunity Booster"></div>
+        <div class="product-body"><h3>Herbal Immunity Booster</h3><p class="desc">Traditional herbal blend with elderberry and echinacea for seasonal defence.</p>
+          <div class="product-foot"><span class="price">RM 65<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+
+      <!-- Personal Care -->
+      <div class="product-card" data-cat="personal" id="personal">
+        <div class="product-img"><span class="cat-tag cat-personal">Personal Care</span><img src="images/shampoo.jpg" alt="Herbal Hair Shampoo"></div>
+        <div class="product-body"><h3>Herbal Hair Shampoo</h3><p class="desc">Gentle botanical shampoo that nourishes scalp and strengthens hair.</p>
+          <div class="product-foot"><span class="price">RM 35<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="personal">
+        <div class="product-img"><span class="cat-tag cat-personal">Personal Care</span><img src="images/toothpaste.jpg" alt="Propolis Toothpaste"></div>
+        <div class="product-body"><h3>Propolis Toothpaste</h3><p class="desc">Fluoride-free propolis toothpaste for healthy gums and fresh breath.</p>
+          <div class="product-foot"><span class="price">RM 18<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="personal">
+        <div class="product-img"><span class="cat-tag cat-personal">Personal Care</span><img src="images/body-lotion.jpg" alt="Nourishing Body Lotion"></div>
+        <div class="product-body"><h3>Nourishing Body Lotion</h3><p class="desc">Shea butter + aloe lotion that hydrates and softens all skin types.</p>
+          <div class="product-foot"><span class="price">RM 42<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+      <div class="product-card" data-cat="personal">
+        <div class="product-img"><span class="cat-tag cat-personal">Personal Care</span><img src="images/hand-sanitizer.jpg" alt="Gentle Hand Sanitizer"></div>
+        <div class="product-body"><h3>Gentle Hand Sanitizer</h3><p class="desc">Alcohol-based sanitizer with aloe vera — kills germs without dryness.</p>
+          <div class="product-foot"><span class="price">RM 15<small>.00</small></span><a href="#" class="btn btn-sm btn-primary">Add to Cart</a></div></div>
+      </div>
+    </div>
+
+    <!-- Bundle offer banner -->
+    <div class="bundle-banner">
+      <div>
+        <h3>Complete Wellness Bundle</h3>
+        <p>Get the Brightening Serum + Collagen Glow Drink + Daily UV Defense at 20% off (RM 197 → RM 157.60) — everything you need to glow from within and protect from outside.</p>
+      </div>
+      <a href="#" class="btn">Shop Bundle — RM 157.60</a>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <div class="container">
+    <h2>Join the Wellness Circle</h2>
+    <p>Get 10% off your first order, plus skincare tips and exclusive bundle offers.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault();alert('Thank you for subscribing!');">
+      <input type="email" aria-label="Email address" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER (identical on every page) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="f-logo"><img src="images/logo.png" alt="Logo"><span>Larver Krasivyy</span></div>
+        <p>Organic Korean-formulated beauty and wellness. Safe, transparent, and botanically backed — for a healthier you, inside and out.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop by Category</h4>
+        <ul>
+          <li><a href="#" data-filter="skincare"><span class="cat-dot skincare"></span>Skincare</a></li>
+          <li><a href="#" data-filter="health"><span class="cat-dot health"></span>Health &amp; Wellness</a></li>
+          <li><a href="#" data-filter="personal"><span class="cat-dot personal"></span>Personal Care</a></li>
+          <li><a href="products.html">Bundle Offers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fa-solid fa-location-dot"></i>Jelebu, Negeri Sembilan, Malaysia</p>
+        <p><i class="fa-solid fa-phone"></i><a href="tel:+60123456789">+60 12-345 6789</a></p>
+        <p><i class="fa-solid fa-envelope"></i><a href="mailto:hello@larverkrasivyy.com">hello@larverkrasivyy.com</a></p>
+        <p><i class="fa-solid fa-clock"></i>Mon–Sat · 9:00 AM – 6:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Larver Krasivyy HM Empire Sdn. Bhd. (Reg. 1305403W). All rights reserved.</span>
+      <span><a href="contactus.html">Contact</a></span>
+    </div>
+  </div>
+</footer>
+
+</div>
+<!-- /WRAPPER -->
+
+<script>
+  // Category filter tabs
+  const tabs = document.querySelectorAll('.filter-tab');
+  const cards = document.querySelectorAll('.product-card');
+  function applyFilter(cat){
+    cards.forEach(c => {
+      c.classList.toggle('hidden', cat !== 'all' && c.dataset.cat !== cat);
+    });
+  }
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    applyFilter(tab.dataset.filter);
+  }));
+  // Open the page already filtered when arriving from a link such as products.html#health
+  function filterFromHash(){
+    const cat = location.hash.replace('#','');
+    if(['skincare','health','personal'].includes(cat)){
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.filter === cat));
+      applyFilter(cat);
+    }
+  }
+  filterFromHash();
+  window.addEventListener('hashchange', filterFromHash);
+  // Dropdown + footer category links also trigger filter
+  document.querySelectorAll('[data-filter]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const cat = el.dataset.filter;
+      tabs.forEach(t => t.classList.toggle('active', t.dataset.filter === cat));
+      applyFilter(cat);
+      document.getElementById('productGrid').scrollIntoView({behavior:'smooth'});
+    });
+  });
+</script>
+</body>
+</html>

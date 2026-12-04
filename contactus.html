@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Larver Krasivyy for product questions, reseller enquiries or order support. Email, phone, map and enquiry form.">
+<title>Contact Us — Larver Krasivyy | Organic Korean Beauty &amp; Health</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WRAPPER: holds header, main and footer -->
+<div class="wrapper">
+
+
+<!-- HEADER + NAVIGATION (identical on every page) -->
+<header class="main-header">
+<div class="topbar">
+  <div class="container">
+    <span class="tagline"><i class="fa-solid fa-leaf"></i> &nbsp;Organic Korean Beauty &amp; Health — KKM Approved</span>
+    <span class="top-icons">
+      <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="#" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+    </span>
+  </div>
+</div>
+
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Larver Krasivyy logo">
+      <span class="brand-text">
+        <span class="brand-name">Larver Krasivyy</span><br>
+        <span class="brand-sub">Organic Korean Beauty &amp; Health</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('nav.main-nav').classList.toggle('open')">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="aboutus.html" class="nav-link">About Us</a></li>
+        <li class="has-dropdown">
+          <a href="products.html" class="nav-link">Products <i class="fa-solid fa-chevron-down"></i></a>
+          <div class="dropdown">
+            <a href="products.html#skincare"><span class="dot skincare"></span>Skincare</a>
+            <a href="products.html#health"><span class="dot health"></span>Health &amp; Wellness</a>
+            <a href="products.html#personal"><span class="dot personal"></span>Personal Care</a>
+          </div>
+        </li>
+        <li class="selected"><a href="contactus.html" class="nav-link active" aria-current="page">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- MAIN: only this area changes between pages -->
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Questions about products, reseller opportunities, or your order? We'd love to hear from you.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Contact form -->
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form onsubmit="event.preventDefault();alert('Thank you! Your message has been sent. We will reply within 1–2 business days.');this.reset();">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+
+      <!-- Side: map + contact cards -->
+      <div class="contact-side">
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps?q=Jelebu,+Negeri+Sembilan,+Malaysia&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Larver Krasivyy location — Jelebu, Negeri Sembilan"></iframe>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <div><h4>Office Location</h4><p>Jelebu, Negeri Sembilan, Malaysia<br>(By appointment only)</p></div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-clock"></i>
+          <div><h4>Business Hours</h4><p>Monday – Saturday: 9:00 AM – 6:00 PM (GMT+8)<br>Sunday &amp; Public Holidays: Closed</p></div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <div><h4>Phone / WhatsApp</h4><p><a href="tel:+60123456789">+60 12-345 6789</a></p></div>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <div><h4>Email</h4><p><a href="mailto:hello@larverkrasivyy.com?subject=Enquiry%20from%20website">hello@larverkrasivyy.com</a></p></div>
+        </div>
+        <div class="social-wrap">
+          <p>Follow us on social media</p>
+          <div class="social-row">
+            <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://tiktok.com" aria-label="TikTok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/60123456789" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER (identical on every page) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="f-logo"><img src="images/logo.png" alt="Logo"><span>Larver Krasivyy</span></div>
+        <p>Organic Korean-formulated beauty and wellness. Safe, transparent, and botanically backed — for a healthier you, inside and out.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop by Category</h4>
+        <ul>
+          <li><a href="products.html#skincare"><span class="cat-dot skincare"></span>Skincare</a></li>
+          <li><a href="products.html#health"><span class="cat-dot health"></span>Health &amp; Wellness</a></li>
+          <li><a href="products.html#personal"><span class="cat-dot personal"></span>Personal Care</a></li>
+          <li><a href="products.html">Bundle Offers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fa-solid fa-location-dot"></i>Jelebu, Negeri Sembilan, Malaysia</p>
+        <p><i class="fa-solid fa-phone"></i><a href="tel:+60123456789">+60 12-345 6789</a></p>
+        <p><i class="fa-solid fa-envelope"></i><a href="mailto:hello@larverkrasivyy.com">hello@larverkrasivyy.com</a></p>
+        <p><i class="fa-solid fa-clock"></i>Mon–Sat · 9:00 AM – 6:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Larver Krasivyy HM Empire Sdn. Bhd. (Reg. 1305403W). All rights reserved.</span>
+      <span><a href="mailto:hello@larverkrasivyy.com">Contact</a></span>
+    </div>
+  </div>
+</footer>
+
+</div>
+<!-- /WRAPPER -->
+
+</body>
+</html>
